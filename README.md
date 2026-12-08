@@ -8,6 +8,8 @@
 index.html   사이트 전체 (HTML, CSS, 스크립트 한 파일)
 img/         사진과 그림
 img/n6/      소식지 6호 지면
+og.jpg       링크 미리보기 그림 (1200×630)
+favicon.png, apple-touch-icon.png   브라우저 탭과 휴대전화 홈 화면 아이콘
 ```
 
 빌드 과정이 없는 정적 사이트입니다. `index.html`을 브라우저로 열면 바로 보입니다. 글꼴(Gothic A1, Noto Serif KR)은 Google Fonts에서 불러옵니다.
@@ -17,6 +19,10 @@ img/n6/      소식지 6호 지면
 1. 이 폴더의 파일을 저장소 맨 위에 올립니다.
 2. 저장소의 **Settings › Pages**에서 Source를 `Deploy from a branch`, 브랜치를 `main`, 폴더를 `/ (root)`로 고릅니다.
 3. 몇 분 뒤 `https://<계정>.github.io/<저장소>/`에서 열립니다.
+
+## 링크 미리보기
+
+카카오톡, 페이스북 등은 미리보기 그림을 전체 주소로만 읽습니다. 사이트 주소가 정해지면 `index.html` 머리의 `og:image`와 `twitter:image` 값 `og.jpg`를 `https://<계정>.github.io/<저장소>/og.jpg`처럼 전체 주소로 바꾸고, `og:url`도 같은 주소로 한 줄 넣으십시오.
 
 ## 화면 주소
 
